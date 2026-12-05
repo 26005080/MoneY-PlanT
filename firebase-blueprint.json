@@ -1,0 +1,191 @@
+{
+  "entities": {
+    "TransactionItem": {
+      "title": "TransactionItem",
+      "description": "A single denomination line item embedded inside a transaction document.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "UUID of the line item"
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["NOTE", "COIN"],
+          "description": "Whether the denomination is a banknote or a coin"
+        },
+        "denomination": {
+          "type": "integer",
+          "description": "Face value in Bangladeshi Taka"
+        },
+        "count": {
+          "type": "integer",
+          "description": "Number of notes or coins"
+        }
+      },
+      "required": ["id", "kind", "denomination", "count"]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "A deposit or withdrawal transaction with embedded denomination items.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["DEPOSIT", "WITHDRAWAL"],
+          "description": "Transaction direction"
+        },
+        "date": {
+          "type": "string",
+          "description": "Transaction date formatted as YYYY-MM-DD"
+        },
+        "reason": {
+          "type": "string",
+          "description": "Optional reason label"
+        },
+        "note": {
+          "type": "string",
+          "description": "Optional free-form note"
+        },
+        "items": {
+          "type": "array",
+          "description": "Embedded list of TransactionItem objects"
+        },
+        "clientCreatedAt": {
+          "type": "integer",
+          "description": "Device epoch millis when first created"
+        },
+        "clientUpdatedAt": {
+          "type": "integer",
+          "description": "Device epoch millis of latest modification for offline LWW"
+        },
+        "deletedAt": {
+          "type": "integer",
+          "description": "Optional tombstone epoch millis for synced deletions"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp on creation (FieldValue.serverTimestamp())"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp on update (FieldValue.serverTimestamp())"
+        }
+      },
+      "required": [
+        "userId",
+        "type",
+        "date",
+        "items",
+        "clientCreatedAt",
+        "clientUpdatedAt",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ProfileSettings": {
+      "title": "ProfileSettings",
+      "description": "User preferences and savings goal synced under users/{uid}/settings/profile.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner"
+        },
+        "language": {
+          "type": "string",
+          "enum": ["bn", "en"],
+          "description": "Selected UI language"
+        },
+        "themeMode": {
+          "type": "string",
+          "enum": ["SYSTEM", "LIGHT", "DARK"],
+          "description": "Theme preference"
+        },
+        "oneTakaNoteEnabled": {
+          "type": "boolean",
+          "description": "Whether 1 taka note is enabled"
+        },
+        "coinsEnabled": {
+          "type": "boolean",
+          "description": "Whether 1, 2, 5 taka coins are enabled"
+        },
+        "savingsGoalAmount": {
+          "type": "integer",
+          "description": "Target savings amount in taka (0 if unset)"
+        },
+        "reminderEnabled": {
+          "type": "boolean",
+          "description": "Whether local deposit reminder is active"
+        },
+        "reminderFrequency": {
+          "type": "string",
+          "enum": ["OFF", "DAILY", "WEEKLY"],
+          "description": "Reminder cadence"
+        },
+        "reminderHour": {
+          "type": "integer",
+          "description": "Reminder hour (0-23)"
+        },
+        "reminderMinute": {
+          "type": "integer",
+          "description": "Reminder minute (0-59)"
+        },
+        "appLockEnabled": {
+          "type": "boolean",
+          "description": "Whether PIN/biometric app lock is enabled"
+        },
+        "clientUpdatedAt": {
+          "type": "integer",
+          "description": "Device epoch millis when settings were updated"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp on creation"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp on update"
+        }
+      },
+      "required": [
+        "userId",
+        "language",
+        "themeMode",
+        "oneTakaNoteEnabled",
+        "coinsEnabled",
+        "savingsGoalAmount",
+        "reminderEnabled",
+        "reminderFrequency",
+        "reminderHour",
+        "reminderMinute",
+        "appLockEnabled",
+        "clientUpdatedAt",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/transactions/{transactionId}": {
+      "schema": {
+        "$ref": "#/entities/Transaction"
+      },
+      "description": "Per-user cash denomination transactions with embedded line items."
+    },
+    "/users/{userId}/settings/profile": {
+      "schema": {
+        "$ref": "#/entities/ProfileSettings"
+      },
+      "description": "Per-user synced app settings and savings goal."
+    }
+  }
+}

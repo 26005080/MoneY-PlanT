@@ -1,0 +1,228 @@
+<resources>
+    <string name="app_name">MoneY PlanT</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_history">ইতিহাস</string>
+    <string name="nav_report">রিপোর্ট</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Actions & Common -->
+    <string name="action_deposit">জমা</string>
+    <string name="action_withdraw">উত্তোলন</string>
+    <string name="action_save">সংরক্ষণ</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="action_edit">সম্পাদনা</string>
+    <string name="action_confirm">নিশ্চিত করুন</string>
+    <string name="action_retry">আবার চেষ্টা করুন</string>
+    <string name="action_close">বন্ধ করুন</string>
+    <string name="action_back">পেছনে</string>
+    <string name="action_ok">ঠিক আছে</string>
+    <string name="action_clear">মুছুন</string>
+
+    <!-- Denominations -->
+    <string name="kind_note">নোট</string>
+    <string name="kind_coin">কয়েন</string>
+    <string name="denomination_note_format">৳%1$d নোট</string>
+    <string name="denomination_coin_format">৳%1$d কয়েন</string>
+
+    <!-- Home / Dashboard -->
+    <string name="home_total_savings">মোট সঞ্চয়</string>
+    <string name="home_total_pieces_format">মজুত আছে %1$dটি নোট ও কয়েন</string>
+    <string name="home_goal_title">সঞ্চয়ের লক্ষ্য</string>
+    <string name="home_goal_set_action">সঞ্চয়ের লক্ষ্য নির্ধারণ করুন</string>
+    <string name="home_goal_current">বর্তমান</string>
+    <string name="home_goal_target">লক্ষ্য</string>
+    <string name="home_goal_remaining">বাকি</string>
+    <string name="home_goal_achieved">লক্ষ্য অর্জিত হয়েছে!</string>
+    <string name="home_plant_stage_seed">ধাপ ১: বীজ</string>
+    <string name="home_plant_stage_sprout">ধাপ ২: অঙ্কুর</string>
+    <string name="home_plant_stage_small">ধাপ ৩: ছোট চারা</string>
+    <string name="home_plant_stage_tree">ধাপ ৪: বড় গাছ</string>
+    <string name="home_plant_stage_fruit">ধাপ ৫: ফলবতী গাছ</string>
+    <string name="home_today_summary">আজ</string>
+    <string name="home_month_summary">এই মাস</string>
+    <string name="home_net_change">নিট পরিবর্তন</string>
+    <string name="home_current_stock">বর্তমান নগদ মজুত</string>
+    <string name="col_note_coin">নোট/কয়েন</string>
+    <string name="col_count">সংখ্যা</string>
+    <string name="col_amount">পরিমাণ</string>
+    <string name="label_total">মোট</string>
+    <string name="home_empty_title">আপনার প্রথম টাকা রোপণ করুন!</string>
+    <string name="home_empty_subtitle">নোট ও কয়েন অনুযায়ী সঞ্চয় লিখতে জমা বাটনে ট্যাপ করুন।</string>
+    <string name="home_guest_banner_title">সব ডিভাইসে সিঙ্ক রাখুন</string>
+    <string name="home_guest_banner_subtitle">ক্লাউডে ব্যাকআপ রাখতে Google দিয়ে সাইন-ইন করুন।</string>
+    <string name="action_sign_in_google">Google দিয়ে সাইন-ইন</string>
+    <string name="home_needs_review_title">মজুতের অসামঞ্জস্য পর্যালোচনা প্রয়োজন</string>
+    <string name="home_needs_review_body">সিঙ্ক হওয়া তথ্যে %1$s তারিখে (%2$s) মজুত ঋণাত্মক হয়ে যাচ্ছে। অনুগ্রহ করে লেনদেনগুলো সংশোধন করুন।</string>
+
+    <!-- Add / Edit Transaction -->
+    <string name="tx_add_title">নতুন লেনদেন</string>
+    <string name="tx_edit_title">লেনদেন সম্পাদনা</string>
+    <string name="tx_date_label">তারিখ</string>
+    <string name="tx_available_format">মজুত আছে: %1$dটি</string>
+    <string name="tx_subtotal_format">৳%1$s</string>
+    <string name="tx_total_pieces_label">মোট নোট/কয়েন</string>
+    <string name="tx_total_amount_label">মোট পরিমাণ</string>
+    <string name="tx_reason_label">কারণ (ঐচ্ছিক)</string>
+    <string name="tx_reason_hint">কারণ লিখুন বা ওপর থেকে বাছাই করুন</string>
+    <string name="tx_note_label">নোট/মন্তব্য (ঐচ্ছিক)</string>
+    <string name="tx_note_hint">অতিরিক্ত বিবরণ লিখুন...</string>
+    <string name="reason_salary">বেতন</string>
+    <string name="reason_business">ব্যবসা</string>
+    <string name="reason_gift">উপহার</string>
+    <string name="reason_savings">সঞ্চয়</string>
+    <string name="reason_expense">খরচ</string>
+    <string name="reason_emergency">জরুরি</string>
+    <string name="cd_decrease_count">%1$s সংখ্যা কমান</string>
+    <string name="cd_increase_count">%1$s সংখ্যা বাড়ান</string>
+
+    <!-- Accounting & Input Validation Errors -->
+    <string name="err_empty_transaction">সংরক্ষণের আগে অন্তত একটি নোট বা কয়েন যোগ করুন।</string>
+    <string name="err_invalid_count">অনুগ্রহ করে সঠিক পূর্ণসংখ্যা লিখুন।</string>
+    <string name="err_count_too_large">লিখিত সংখ্যাটি অতিরিক্ত বড়।</string>
+    <string name="err_negative_stock_format">লেনদেনটি করা সম্ভব নয়: %2$s তারিখে %1$s-এর মজুত ঋণাত্মক হয়ে যাবে (মজুত: %3$dটি, চাওয়া হয়েছে: %4$dটি)।</string>
+    <string name="err_delete_negative_stock_format">মুছে ফেলা সম্ভব নয়: %2$s তারিখে %1$s-এর মজুত ঋণাত্মক হয়ে যাবে (মজুত: %3$dটি, প্রয়োজন: %4$dটি)।</string>
+
+    <!-- History -->
+    <string name="history_title">লেনদেনের ইতিহাস</string>
+    <string name="history_filter_all">সব</string>
+    <string name="history_filter_deposit">জমা</string>
+    <string name="history_filter_withdraw">উত্তোলন</string>
+    <string name="history_search_hint">কারণ বা নোট দিয়ে খুঁজুন</string>
+    <string name="history_date_range">তারিখের সীমা</string>
+    <string name="history_date_range_all">সব তারিখ</string>
+    <string name="history_pieces_format">%1$dটি</string>
+    <string name="history_empty_title">কোনো লেনদেন পাওয়া যায়নি</string>
+    <string name="history_empty_subtitle">ফিল্টার পরিবর্তন করুন অথবা নতুন জমা বা উত্তোলন যোগ করুন।</string>
+    <string name="tx_detail_title">লেনদেনের বিবরণ</string>
+    <string name="tx_delete_confirm_title">লেনদেন মুছে ফেলবেন?</string>
+    <string name="tx_delete_confirm_message">এটি লেনদেনটি মুছে ফেলবে এবং মজুত ও রিপোর্ট নতুন করে হিসাব করবে।</string>
+    <string name="tx_sync_pending">সিঙ্ক অপেক্ষমাণ</string>
+    <string name="tx_sync_synced">সিঙ্ক সম্পন্ন</string>
+    <string name="tx_sync_error">সিঙ্ক ত্রুটি</string>
+
+    <!-- Reports -->
+    <string name="report_title">আর্থিক রিপোর্ট</string>
+    <string name="report_daily">দৈনিক</string>
+    <string name="report_monthly">মাসিক</string>
+    <string name="report_yearly">বাৎসরিক</string>
+    <string name="report_custom">কাস্টম</string>
+    <string name="report_period_label">সময়কাল</string>
+    <string name="report_pick_date">তারিখ বাছুন</string>
+    <string name="report_pick_month_year">মাস ও বছর</string>
+    <string name="report_pick_year">বছর বাছুন</string>
+    <string name="report_start_date">শুরুর তারিখ</string>
+    <string name="report_end_date">শেষ তারিখ</string>
+    <string name="report_total_deposit">মোট জমা</string>
+    <string name="report_total_withdrawal">মোট উত্তোলন</string>
+    <string name="report_net_change">নিট পরিবর্তন</string>
+    <string name="report_closing_balance">সমাপনী স্থিতি</string>
+    <string name="report_opening_balance">প্রারম্ভিক স্থিতি</string>
+    <string name="report_pieces_count">%1$dটি</string>
+    <string name="report_comparison_title">পূর্ববর্তী সময়ের সাথে তুলনা</string>
+    <string name="report_prev_period_range">পূর্ববর্তী: %1$s</string>
+    <string name="report_chart_title">জমা বনাম উত্তোলন</string>
+    <string name="report_highlights_title">সর্বাধিক লেনদেন</string>
+    <string name="report_most_deposited">সবচেয়ে বেশি জমা</string>
+    <string name="report_most_withdrawn">সবচেয়ে বেশি উত্তোলন</string>
+    <string name="report_none">নেই</string>
+    <string name="report_denomination_table">নোট ও কয়েন ভিত্তিক হিসাব</string>
+    <string name="col_opening_count">প্রারম্ভিক</string>
+    <string name="col_deposited_count">জমা সংখ্যা</string>
+    <string name="col_deposited_amount">জমা টাকা</string>
+    <string name="col_withdrawn_count">উত্তোলন সংখ্যা</string>
+    <string name="col_withdrawn_amount">উত্তোলন টাকা</string>
+    <string name="col_net_amount">নিট টাকা</string>
+    <string name="col_closing_count">সমাপনী</string>
+    <string name="col_closing_amount">সমাপনী টাকা</string>
+    <string name="report_export_pdf">PDF এক্সপোর্ট</string>
+    <string name="report_export_csv">CSV এক্সপোর্ট</string>
+    <string name="report_empty_period">এই সময়কালে কোনো লেনদেন নেই। প্রারম্ভিক ও সমাপনী মজুত নিচে সঠিকভাবে দেখানো হয়েছে।</string>
+    <string name="report_generated_at">তৈরির তারিখ: %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_section_account">Google অ্যাকাউন্ট ও সিঙ্ক</string>
+    <string name="settings_section_general">ভাষা ও থিম</string>
+    <string name="settings_section_denominations">নোট ও কয়েন</string>
+    <string name="settings_section_goal_reminder">লক্ষ্য ও রিমাইন্ডার</string>
+    <string name="settings_section_security">নিরাপত্তা</string>
+    <string name="settings_section_backup">ব্যাকআপ ও রিস্টোর</string>
+    <string name="settings_section_about">অ্যাপ সম্পর্কে</string>
+
+    <string name="settings_language">ভাষা</string>
+    <string name="language_bengali">বাংলা</string>
+    <string name="language_english">English</string>
+    <string name="settings_theme">থিম</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_dark">ডার্ক</string>
+
+    <string name="settings_one_taka_note">৳১ নোট চালু করুন</string>
+    <string name="settings_one_taka_note_desc">মজুত ও ফর্মে ১ টাকার কাগজের নোট রাখুন</string>
+    <string name="settings_coins_enabled">কয়েন চালু করুন (৳১, ৳২, ৳৫)</string>
+    <string name="settings_coins_enabled_desc">কাগজের নোট থেকে আলাদাভাবে কয়েন হিসাব করুন</string>
+
+    <string name="settings_savings_goal">সঞ্চয়ের লক্ষ্য (৳)</string>
+    <string name="settings_savings_goal_unset">নির্ধারিত নয়</string>
+    <string name="settings_reminder_frequency">জমা রিমাইন্ডার</string>
+    <string name="reminder_off">বন্ধ</string>
+    <string name="reminder_daily">দৈনিক</string>
+    <string name="reminder_weekly">সাপ্তাহিক</string>
+    <string name="settings_reminder_time">রিমাইন্ডারের সময়</string>
+    <string name="reminder_notification_title">আপনার MoneY PlanT-এ পানি দেওয়ার সময়!</string>
+    <string name="reminder_notification_body">আজ কি কোনো নোট বা কয়েন জমিয়েছেন? এখনই হিসাব লিখে রাখুন।</string>
+    <string name="reminder_channel_name">জমা রিমাইন্ডার</string>
+    <string name="reminder_channel_desc">নগদ সঞ্চয় লিখে রাখার স্থানীয় রিমাইন্ডার</string>
+
+    <string name="settings_app_lock">অ্যাপ লক (পিন / বায়োমেট্রিক)</string>
+    <string name="settings_app_lock_desc">৪-সংখ্যার পিন এবং বায়োমেট্রিক দিয়ে সঞ্চয় সুরক্ষিত রাখুন</string>
+    <string name="settings_change_pin">পিন পরিবর্তন</string>
+    <string name="lock_setup_title">৪-সংখ্যার পিন সেট করুন</string>
+    <string name="lock_enter_pin">আনলক করতে পিন দিন</string>
+    <string name="lock_confirm_pin">পুনরায় পিন দিন</string>
+    <string name="lock_pin_mismatch">পিন মেলেনি। আবার চেষ্টা করুন।</string>
+    <string name="lock_wrong_pin">ভুল পিন। আবার চেষ্টা করুন।</string>
+    <string name="lock_use_biometric">বায়োমেট্রিক ব্যবহার করুন</string>
+    <string name="lock_biometric_title">MoneY PlanT আনলক করুন</string>
+    <string name="lock_biometric_subtitle">আপনার সঞ্চয়ের হিসাব দেখতে যাচাই করুন</string>
+    <string name="lock_biometric_negative">পিন ব্যবহার করুন</string>
+
+    <string name="settings_export_json">JSON ব্যাকআপ এক্সপোর্ট</string>
+    <string name="settings_import_json">JSON ব্যাকআপ থেকে রিস্টোর</string>
+    <string name="backup_restore_confirm_title">বর্তমান তথ্য প্রতিস্থাপন করবেন?</string>
+    <string name="backup_restore_confirm_message">এই ব্যাকআপ (%1$dটি লেনদেন) রিস্টোর করলে ডিভাইসের বর্তমান লেনদেন ও সেটিংস প্রতিস্থাপিত হবে। এগোবেন?</string>
+    <string name="backup_export_success">ব্যাকআপ সফলভাবে এক্সপোর্ট হয়েছে।</string>
+    <string name="backup_restore_success">ব্যাকআপ সফলভাবে রিস্টোর হয়েছে।</string>
+    <string name="backup_invalid_file">ব্যাকআপ ফাইলটি সঠিক নয় বা ক্ষতিগ্রস্ত।</string>
+
+    <!-- Account & Sync -->
+    <string name="sync_status_guest">অফলাইন / গেস্ট মোড</string>
+    <string name="sync_status_signed_in">সাইন-ইন করা আছে</string>
+    <string name="sync_last_synced">সর্বশেষ সিঙ্ক: %1$s</string>
+    <string name="sync_never">কখনো না</string>
+    <string name="sync_pending_count">অপেক্ষমাণ পরিবর্তন: %1$dটি</string>
+    <string name="sync_in_progress">সিঙ্ক হচ্ছে…</string>
+    <string name="sync_now">এখনই সিঙ্ক করুন</string>
+    <string name="sync_sign_out">সাইন আউট</string>
+    <string name="sync_delete_cloud">ক্লাউড তথ্য মুছুন</string>
+    <string name="sync_firebase_not_configured">Firebase এখনো সেটআপ করা হয়নি। সিঙ্ক করতে app/ ফোল্ডারে google-services.json যোগ করুন এবং Firebase Console থেকে Google Sign-In চালু করুন। আপনি অফলাইনে ব্যবহার চালিয়ে যেতে পারেন।</string>
+    <string name="sync_merge_title">তথ্য কীভাবে সিঙ্ক করবেন?</string>
+    <string name="sync_merge_message">ডিভাইসে %1$dটি এবং ক্লাউডে %2$dটি লেনদেন রয়েছে। চাইলে আগে JSON ব্যাকআপ রাখতে পারেন অথবা সিঙ্কের ধরন বেছে নিন।</string>
+    <string name="sync_merge_option_merge">একত্রিত করুন (UUID অনুযায়ী)</string>
+    <string name="sync_merge_option_cloud">শুধু ক্লাউডের তথ্য রাখুন</string>
+    <string name="sync_merge_option_local">শুধু ডিভাইসের তথ্য রাখুন</string>
+    <string name="sync_backup_first">আগে JSON ব্যাকআপ সেভ করুন</string>
+    <string name="sync_signout_title">সাইন আউট</string>
+    <string name="sync_signout_message">এই ডিভাইসে তথ্যের একটি স্থানীয় কপি রাখতে চান নাকি মুছে ফেলতে চান?</string>
+    <string name="sync_signout_keep">স্থানীয় কপি রাখুন</string>
+    <string name="sync_signout_clear">স্থানীয় তথ্য মুছুন</string>
+    <string name="sync_delete_cloud_title">ক্লাউড তথ্য মুছে ফেলবেন?</string>
+    <string name="sync_delete_cloud_message">এতে আপনার Google ক্লাউড অ্যাকাউন্টের সব লেনদেন ও সেটিংস স্থায়ীভাবে মুছে যাবে। ডিভাইসের তথ্য মুছবে না।</string>
+    <string name="sync_delete_cloud_success">ক্লাউডের তথ্য মুছে ফেলা হয়েছে। স্থানীয় তথ্য সুরক্ষিত আছে।</string>
+
+    <string name="about_version_format">সংস্করণ %1$s</string>
+    <string name="about_tagline">বাংলাদেশি নোট ও কয়েন অনুযায়ী অফলাইন-ফার্স্ট নগদ সঞ্চয়ের হিসাব।</string>
+</resources>

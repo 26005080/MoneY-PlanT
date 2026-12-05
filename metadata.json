@@ -1,0 +1,6 @@
+{
+  "name": "MoneY PlanT",
+  "description": "Offline-first Bangladeshi Taka denomination-based cash savings tracker with Cloud Firestore sync",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
